@@ -8,10 +8,15 @@ jobs:
               run : echo "Hello from job-1"
             - name: create a directory
               run : mkdir mydir
-            - name : create a file in the directory
+            - name: create a file in the directory
               run : touch mydir/myfile.txt
             - name: List files in the directory
               run : ls -l 
+
+
+
+
+              
 
 
 
