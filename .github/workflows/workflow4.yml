@@ -1,4 +1,4 @@
-name: CI and build of java code
+name: Workflow4 Create file & read file
 on: push 
 jobs:
     create-file:
