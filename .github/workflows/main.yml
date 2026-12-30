@@ -12,8 +12,6 @@ jobs:
               run: touch mydir/myfile.txt
             - name: List files in the directory
               run: ls -l
-              
-
 
 
 
