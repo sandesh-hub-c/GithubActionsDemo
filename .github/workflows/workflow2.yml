@@ -1,5 +1,14 @@
-name: workflow-2 to execute parallel jobs
-on: workflow_dispatch
+name: workflow-3 on push-->trigger workflow whenever there is a push to the repository 
+on: 
+    push:
+    branches:
+      - main
+    schedule:
+      - cron: '13 19 30 * *'
+    workflow_dispatch: 
+    pull_request:
+      branches:
+      - main
 jobs:
   job-1: 
       runs-on: ubuntu-latest
@@ -8,7 +17,7 @@ jobs:
               run : echo "Hello from job-1"
             - name: create a directory
               run : mkdir mydir
-            - name : create a file in the directory
+            - name: create a file in the directory
               run : touch mydir/myfile.txt
             - name: List files in the directory
               run : ls -l 
