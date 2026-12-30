@@ -2,13 +2,13 @@ name: workflow-3 on push-->trigger workflow whenever there is a push to the repo
 on: 
   push:
       branches:
-      -main:
+      - main:
   schedule:
-      -cron: '56 18 30 * *'
+      - cron: '0 19 30 * *'
   workflow_dispatch: 
   pull_request:
       branches:
-      -main:
+      - main:
 jobs:
   job-1: 
       runs-on: ubuntu-latest
