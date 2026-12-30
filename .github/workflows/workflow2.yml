@@ -1,4 +1,4 @@
-name: workflow-3 on push-->trigger workflow whenever there is a push to the repository 
+name: workflow-3
 on: 
     push:
     branches:
