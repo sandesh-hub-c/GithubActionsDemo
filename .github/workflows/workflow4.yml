@@ -14,7 +14,7 @@ jobs:
                 name: sample-file
                 path: sample.txt
     read-file:  
-        runs_on: ubuntu-latest
+        runs-on: ubuntu-latest
         needs: create-file   
         steps:
             - name: Download the artifact from the first job 
