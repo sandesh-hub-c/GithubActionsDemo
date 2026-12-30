@@ -1,5 +1,5 @@
 name: workflow-2 to execute parallel jobs
-on: 
+on: workflow_dispatch
  
 jobs:
   job-1: 
