@@ -19,7 +19,7 @@ jobs:
             - name: Execute command 2 
               run : echo "Hello from job-2"
             - name: Echo the current date & time
-              run : date
+              run: date
             - name: Install a package 
               run: sudo apt-get update && sudo apt-get install -y curl
             - name: Check the installed package version
