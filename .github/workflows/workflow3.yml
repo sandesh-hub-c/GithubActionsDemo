@@ -4,7 +4,7 @@ on:
         branches:
         - main
     schedule:
-        - cron: '0 19 30 * *'
+        - cron: '39 19 30 * *'
     workflow_dispatch: 
     pull_request:
         branches:
