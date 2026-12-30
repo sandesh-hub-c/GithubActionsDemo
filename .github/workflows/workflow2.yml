@@ -1,0 +1,25 @@
+name: workflow-2 to execute parallel jobs
+on: workflow_dispatch
+jobs:
+  job-1: 
+      runs-on: ubuntu-latest
+      steps:
+            - name: Execute command 1 
+              run : echo "Hello from job-1"
+            - name: create a directory
+              run : mkdir mydir
+            - name : create a file in the directory
+              run : touch mydir/myfile.txt
+            - name: List files in the directory
+              run : ls -l 
+  job-2: 
+      runs-on: ubuntu-24.04
+      steps:
+            - name: Execute command 2 
+              run : echo "Hello from job-2"
+            - name: Echo the current date & time
+              run : date
+            - name: Install a package 
+              run: sudo apt-get update && apt-get install -y curl
+            - name: Check the installed package version
+              run: curl --version
